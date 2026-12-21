@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open-Bioflex-E85 – Application Android alternative pour boîtier E85 Bioflex Connect (Biomotors)</title>
+<meta name="description" content="Application Android libre pour boîtier E85 Biomotors Bioflex Connect : lecture du taux d'éthanol en direct, réglage de l'enrichissement à chaud et à froid et du seuil de départ à froid, sans l'appli officielle.">
+<meta name="keywords" content="Bioflex Connect, Biomotors, boîtier E85, flex fuel, taux d'éthanol, enrichissement à froid, application Android, Bluetooth BLE, open source">
+<link rel="canonical" href="https://yliabaguette.github.io/open-bioflex-e85/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Open-Bioflex-E85 – Appli alternative pour boîtier E85 Bioflex Connect">
+<meta property="og:description" content="Lis le taux d'éthanol et règle l'enrichissement de ton boîtier E85 Biomotors Bioflex Connect depuis ton téléphone Android.">
+<meta property="og:url" content="https://yliabaguette.github.io/open-bioflex-e85/">
+<meta property="og:image" content="https://yliabaguette.github.io/open-bioflex-e85/img/logo.webp">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="img/logo.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Open-Bioflex-E85",
+  "alternateName": "Alternative à l'application Bioflex Connect",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Android",
+  "description": "Application Android libre pour boîtier E85 Biomotors Bioflex Connect : lecture du taux d'éthanol et réglage de l'enrichissement à chaud et à froid.",
+  "url": "https://yliabaguette.github.io/open-bioflex-e85/",
+  "downloadUrl": "https://github.com/YliaLaBaguette/open-bioflex-e85/releases/latest",
+  "codeRepository": "https://github.com/YliaLaBaguette/open-bioflex-e85",
+  "license": "https://opensource.org/licenses/MIT",
+  "inLanguage": "fr",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+}
+</script>
+<style>
+:root{--bg:#fff;--fg:#1c2330;--muted:#5b6678;--card:#f3f6fa;--accent:#1f7a4d;--line:#dde3ec}
+@media(prefers-color-scheme:dark){:root{--bg:#10151d;--fg:#e6ebf2;--muted:#9aa6b8;--card:#19212d;--accent:#4cc38a;--line:#2a3445}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:32px 20px 64px}
+header{text-align:center;padding:16px 0 8px}
+header img{width:130px;height:auto}
+h1{font-size:2rem;margin:.4em 0 .2em}
+h2{margin-top:2.2em;border-bottom:1px solid var(--line);padding-bottom:.2em}
+.lead{color:var(--muted);font-size:1.1rem;max-width:640px;margin:0 auto}
+.cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:24px 0}
+.cta a{padding:10px 18px;border-radius:8px;border:1px solid var(--accent);color:var(--accent);text-decoration:none;font-weight:600}
+.cta a.main{background:var(--accent);color:var(--bg)}
+a{color:var(--accent)}
+.shots{display:flex;flex-wrap:wrap;gap:16px;justify-content:center}
+.shots img{width:240px;max-width:100%;height:auto;border-radius:10px;border:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{background:var(--card);border-radius:10px;padding:14px 16px}
+.card h3{margin:.1em 0 .3em;font-size:1rem}
+.warn{background:var(--card);border-left:4px solid var(--accent);padding:12px 16px;border-radius:6px;color:var(--muted)}
+footer{margin-top:3em;color:var(--muted);font-size:.9rem;text-align:center}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img src="img/logo.webp" alt="Logo Open-Bioflex-E85" width="130">
+  <h1>Open-Bioflex-E85</h1>
+  <p class="lead">Application Android libre, alternative à l'appli officielle <strong>Bioflex Connect</strong> du boîtier E85 <strong>Biomotors</strong> : lis le taux d'éthanol en direct et règle toi-même l'enrichissement.</p>
+  <div class="cta">
+    <a class="main" href="https://github.com/YliaLaBaguette/open-bioflex-e85/releases/latest">Télécharger l'APK</a>
+    <a href="https://github.com/YliaLaBaguette/open-bioflex-e85/blob/main/docs/GUIDE-APP.md">Guide d'utilisation</a>
+    <a href="https://github.com/YliaLaBaguette/open-bioflex-e85">Code source</a>
+  </div>
+</header>
+
+<h2>Pourquoi cette application ?</h2>
+<p>Avec un compte particulier, l'application officielle Bioflex Connect est en <strong>lecture seule</strong> : taux d'éthanol, température, seuil de départ à froid. Seul un compte installateur peut modifier les réglages. Open-Bioflex-E85 permet de régler son propre boîtier E85 soi-même, en Bluetooth, sans passer par un garage partenaire.</p>
+
+<div class="shots">
+  <img src="img/ecran-dashboard.png" alt="Tableau de bord Open-Bioflex-E85 : taux d'éthanol E85, température et mode chaud/froid" loading="lazy">
+  <img src="img/ecran-selection.png" alt="Sélection du boîtier E85 Bioflex parmi les appareils Bluetooth" loading="lazy">
+</div>
+
+<h2>Fonctionnalités</h2>
+<div class="grid">
+  <div class="card"><h3>Taux d'éthanol en direct</h3>Lecture en temps réel du taux d'E85 et de la température, mode chaud ou froid déduit.</div>
+  <div class="card"><h3>Réglage de l'enrichissement</h3>Enrichissement à chaud et à froid, seuil de déclenchement du mode froid, consigne de démarrage. Chaque écriture est vérifiée par l'écho du boîtier.</div>
+  <div class="card"><h3>Connexion Bluetooth simple</h3>Détection automatique du boîtier, connexion persistante et reconnexion automatique.</div>
+  <div class="card"><h3>Mode aperçu et thème nuit</h3>Tableau de bord avec données fictives, sans boîtier, et thème clair ou sombre.</div>
+  <div class="card"><h3>Mode avancé</h3>Journal exportable, commandes brutes, trame décodée champ par champ.</div>
+  <div class="card"><h3>Protocole documenté</h3>Protocole BLE du boîtier décodé et publié, client Python de test inclus.</div>
+</div>
+
+<h2>Démarrage rapide</h2>
+<ol>
+  <li>Télécharger l'APK depuis la <a href="https://github.com/YliaLaBaguette/open-bioflex-e85/releases/latest">dernière release</a> et l'installer (sources inconnues, puis permission Bluetooth).</li>
+  <li>Mettre le contact et fermer l'application officielle Bioflex Connect.</li>
+  <li>Ouvrir l'application : le boîtier apparaît en vert, un appui suffit pour afficher le taux d'E85 en direct.</li>
+</ol>
+
+<h2>Documentation</h2>
+<ul>
+  <li><a href="https://github.com/YliaLaBaguette/open-bioflex-e85/blob/main/docs/GUIDE-APP.md">Guide d'utilisation de l'application</a></li>
+  <li><a href="https://github.com/YliaLaBaguette/open-bioflex-e85/blob/main/docs/PROTOCOL.md">Protocole BLE du boîtier Bioflex</a></li>
+  <li><a href="https://github.com/YliaLaBaguette/open-bioflex-e85/blob/main/docs/COMMANDES.md">Commandes de la trame (lettres, écriture)</a></li>
+  <li><a href="https://github.com/YliaLaBaguette/open-bioflex-e85/blob/main/docs/PROCEDURE-INSTALLATION.md">Contrôle du véhicule et méthode de réglage à l'OBD</a></li>
+</ul>
+
+<h2>Limites et avertissement</h2>
+<p class="warn">Testé sur boîtier <strong>STD</strong> (injection indirecte) uniquement ; les boîtiers GDI (injection directe) ne sont pas pris en charge. Toute écriture par Bluetooth désactive le bouton et le potentiomètre internes du boîtier. Destiné à un boîtier que l'on possède, à usage personnel ou éducatif : modifier les réglages d'injection sort du cadre de l'homologation du boîtier et relève de la responsabilité de l'utilisateur. Les marques « Bioflex » et « Biomotors » restent la propriété de leur éditeur ; projet indépendant, non affilié.</p>
+
+<h2>In English</h2>
+<p><strong>Open-Bioflex-E85</strong> is a free, open-source Android app, an alternative to the official Biomotors <em>Bioflex Connect</em> app for the Bioflex E85 flex-fuel box. It reads the ethanol content over Bluetooth Low Energy and lets you adjust cold/hot enrichment and the cold-start threshold yourself. The reverse-engineered BLE protocol is documented in the repository. Download the APK from the <a href="https://github.com/YliaLaBaguette/open-bioflex-e85/releases/latest">latest release</a>.</p>
+
+<footer>Licence MIT · <a href="https://github.com/YliaLaBaguette/open-bioflex-e85">github.com/YliaLaBaguette/open-bioflex-e85</a></footer>
+</main>
+</body>
+</html>
